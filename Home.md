@@ -15,7 +15,7 @@ ViewTurbo GUI 默认提供一个本地 HTTP 代理，地址为：http://127.0.0.
 ViewTurbo GUI 是一款高性能代理工具，可以方便地配置和管理网络代理。
 
 你可以访问官网获取最新版本：
-👉 [ViewTurbo 官网](https://viewturbo.github.io/web/)
+👉 [ViewTurbo 官网](https://viewturbo.net)
 
 进入官网后，选择适合你的操作系统（Windows / Linux），下载并安装 ViewTurbo GUI 版本。
 
